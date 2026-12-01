@@ -1,0 +1,33 @@
+{
+  "name": "foundable",
+  "displayName": "Foundable",
+  "version": "1.0.0",
+  "description": "Give Ted, your AI employee, work on your business, see how it's doing and decide what's waiting.",
+  "author": {
+    "name": "Foundable",
+    "email": "support@foundable.com"
+  },
+  "publisher": "Autono Labs, Inc.",
+  "homepage": "https://foundable.com",
+  "repository": "https://github.com/Autono-Labs/foundable-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "foundable",
+    "ted",
+    "mcp",
+    "small-business",
+    "website",
+    "email",
+    "social-media",
+    "marketing"
+  ],
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "business",
+    "marketing",
+    "foundable"
+  ],
+  "mcpServers": "./mcp.json"
+}
