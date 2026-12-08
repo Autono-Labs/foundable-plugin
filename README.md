@@ -2,7 +2,7 @@
 
 Official [Foundable](https://foundable.com) plugin and remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **ChatGPT, Claude, Grok (Grok Bot & Grok Build), Muse, Cursor, and any MCP-compatible client**.
 
-Foundable gives you **Ted, your AI employee**, who builds and publishes your website, takes payments with a **0% Foundable sales cut**, and runs your email, phone, social media, videos, and ads in the background.
+Foundable is the platform where your business runs on its own. **Ted, your AI employee**, runs every part of your business for you end to end in the background while you see everything he is doing and thinking, handling your business launch, payments with a **0% Foundable sales cut**, email, phone, social media, videos, and ads.
 
 Connect your AI assistant or editor to give Ted work, check your business numbers and what he has done, and approve what is waiting for your OK.
 
@@ -20,7 +20,7 @@ Connect your AI assistant or editor to give Ted work, check your business number
 ```
 
 - **Endpoint:** `https://mcp.foundable.com/api/mcp`
-- **Authentication:** OAuth 2.0 with PKCE — zero API key needed. Sign in with your Foundable account when prompted.
+- **Authentication:** OAuth 2.0 with PKCE, no API key needed. Sign in with your Foundable account when prompted.
 
 ## Connect your client
 
