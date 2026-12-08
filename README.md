@@ -1,21 +1,12 @@
 # Foundable
 
-Plugin that connects Grok Bot and Grok Build to [Foundable](https://foundable.com), where Ted, your AI employee, builds and
-runs your business with you: your website, email and social posts. It uses Foundable's own remote
-[Model Context Protocol](https://modelcontextprotocol.io/) server.
+Official [Foundable](https://foundable.com) plugin and remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **ChatGPT, Claude, Grok (Grok Bot & Grok Build), Muse, Cursor, and any MCP-compatible client**.
 
-Give Ted work, see how your business is doing and what he's done, and decide what's waiting for your OK.
+Foundable gives you **Ted, your AI employee**, who builds and publishes your website, takes payments with a **0% Foundable sales cut**, and runs your email, phone, social media, videos, and ads in the background.
 
-## Install
+Connect your AI assistant or editor to give Ted work, check your business numbers and what he has done, and approve what is waiting for your OK.
 
-- **Grok Bot:** open **Connect apps**, search for **Foundable** and add it, then log in to Foundable when asked.
-- **Grok Build:** open **Customize** in the sidebar, find **Foundable**, choose **Install** and log in to Foundable when
-  asked.
-
-You need a Foundable account. Each message to Ted draws on the weekly usage of the business owner's Foundable plan, and
-reading what he's done, what's waiting and your business's numbers draws on none.
-
-## MCP
+## Remote MCP server
 
 ```json
 {
@@ -28,8 +19,17 @@ reading what he's done, what's waiting and your business's numbers draws on none
 }
 ```
 
-Auth is OAuth 2.0 with PKCE. The app signs in with the client document it publishes, so the sign-in screen names it, and
-you log in to Foundable. There's no API key or client ID to configure.
+- **Endpoint:** `https://mcp.foundable.com/api/mcp`
+- **Authentication:** OAuth 2.0 with PKCE — zero API key needed. Sign in with your Foundable account when prompted.
+
+## Connect your client
+
+- **ChatGPT, Claude, Grok, and Muse:** In Foundable, open **Settings → Integrations → AI assistants**, pick your assistant, and follow the guided setup prompt. See the [AI assistants setup guide](https://docs.foundable.com/ted/ai-assistants) for plan requirements and step-by-step details.
+- **Grok Bot:** Open **Connect apps**, search for **Foundable**, add it, and sign in to Foundable when asked.
+- **Grok Build:** Open **Customize** in the sidebar, find **Foundable**, choose **Install**, and sign in to Foundable when asked.
+- **Cursor and other MCP clients:** Install this plugin or add the `mcpServers` block above to your MCP configuration, then complete the OAuth 2.0 sign-in in your browser.
+
+You need a Foundable account. Messages that give Ted work draw on the weekly usage of the business owner's Foundable plan (see [plans and pricing](https://foundable.com/pricing)); reading what Ted has done, what is waiting, and your business's numbers draws on none.
 
 ## What you can ask
 
@@ -39,11 +39,13 @@ you log in to Foundable. There's no API key or client ID to configure.
 - "What's waiting for my OK in Foundable?"
 - "Tell Ted we're closed on Sundays from now on."
 
-Some things only happen in Foundable itself: refunds, purchases, team changes, deleting a business, and approving changes in
-your connected apps. See [using Ted from an AI assistant](https://docs.foundable.com/ted/ai-assistants).
+Some actions only happen inside Foundable itself: refunds, purchases, team changes, deleting a business, and approving changes in connected apps. See [using Ted from an AI assistant](https://docs.foundable.com/ted/ai-assistants).
 
-## Support and privacy
+## Links and support
 
+- Website: [foundable.com](https://foundable.com)
+- Pricing: [foundable.com/pricing](https://foundable.com/pricing)
+- Documentation: [docs.foundable.com/ted/ai-assistants](https://docs.foundable.com/ted/ai-assistants)
 - Support: [foundable.com/contact](https://foundable.com/contact)
 - Privacy policy: [foundable.com/privacy](https://foundable.com/privacy)
 - Terms: [foundable.com/terms](https://foundable.com/terms)
