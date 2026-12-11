@@ -49,3 +49,6 @@ Some actions only happen inside Foundable itself: refunds, purchases, team chang
 - Support: [foundable.com/contact](https://foundable.com/contact)
 - Privacy policy: [foundable.com/privacy](https://foundable.com/privacy)
 - Terms: [foundable.com/terms](https://foundable.com/terms)
+- Glama MCP Connector: [glama.ai/mcp/connectors/io.github.Autono-Labs/foundable](https://glama.ai/mcp/connectors/io.github.Autono-Labs/foundable)
+- Developer Hub: [autono-labs.github.io/mcp/](https://autono-labs.github.io/mcp/)
+- Free AI Visibility Checker: [foundable.com/aeo](https://foundable.com/aeo)
